@@ -18,7 +18,7 @@ Desde a Antiguidade, os jardins são associados ao paraíso, ao refúgio sagrado
 
 Decodificar a mensagem desse sonho requer observar a vitalidade do cenário: os botões estavam se abrindo ou murchando? O solo era fértil ou tomado por ervas daninhas? Cada detalhe revela como você está nutrindo suas emoções, seus relacionamentos e seus projetos mais queridos no mundo desperto.
 
-##### Em resumo: o que significa sonhar com flores, jardins e plantações?
+#### Em resumo: o que significa sonhar com flores, jardins e plantações?
 
 * **Florescimento Interior:** As flores representam o desabrochar do potencial criativo, a beleza das virtudes e a chegada de fases felizes no amor e na família.
 * **Cultivo e Cuidado:** O jardim reflete a saúde da sua mente e das suas emoções; cuidar de um jardim indica autocuidado e atenção às relações pessoais.
@@ -37,19 +37,19 @@ A **plantação**, por sua vez, ativa a *Lei da Semeadura e da Colheita*. Ela no
 
 Para compreender a mensagem exata do seu sonho com flores e terrenos cultivados, analise como você se sentiu e os detalhes marcantes da cena.
 
-##### Sonhar com jardim florido e colorido
+#### Sonhar com jardim florido e colorido
 
 Estar em um jardim repleto de flores coloridas e perfumadas é um dos sonhos mais agradáveis e auspiciosos. Esse cenário sinaliza o **florescimento da alma**, paz doméstica e a chegada de um ciclo pleno de alegria e abundância.
 
 As cores das flores trazem nuances adicionais: flores vermelhas destacam a paixão e o entusiasmo; flores brancas indicam paz e pureza de intenções; flores amarelas anunciam prosperidade e clareza mental. A experiência confirma que o seu mundo interno está em total sintonia com a luz.
 
-##### Sonhar que cultiva ou planta flores
+#### Sonhar que cultiva ou planta flores
 
 O ato de plantar mudas ou sementes de flores revela proatividade e investimento consciente no futuro. Você está cultivando relacionamentos mais saudáveis, nutrindo novos projetos profissionais ou dedicando-se ao autoconhecimento.
 
 Esse sonho confirma que as atitudes positivas que você está tomando hoje trarão frutos belíssimos em breve. Continue regando suas intenções com paciência e dedicação.
 
-##### Sonhar com flores murchas ou secas
+#### Sonhar com flores murchas ou secas
 
 Encontrar flores murchas, secas ou caindo das pétalas funciona como um alerta carinhoso do inconsciente. Esse símbolo aponta para decepções recentes, tristeza retida ou a sensação de que um ciclo bonito chegou ao fim.
 
@@ -61,25 +61,25 @@ Receber um buquê de flores de presente representa reconhecimento, afeto e admir
 
 Se for entregue por um desconhecido, o prenúncio é de novas amizades, propostas amorosas ou oportunidades profissionais que trarão grande valorização pessoal.
 
-##### Sonhar com plantação vasta e verdejante
+#### Sonhar com plantação vasta e verdejante
 
 Ver uma plantação de milho, trigo ou hortaliças estendendo-se até o horizonte é o símbolo supremo de **fartura e segurança material**. Representa o sucesso dos seus empreendimentos e a certeza de que haverá provimento para você e sua família.
 
 Esse sonho traz um profundo alento para quem atravessava preocupações financeiras, confirmando que a fase de escassez ficou para trás.
 
-##### Sonhar que colhe frutos em uma plantação
+#### Sonhar que colhe frutos em uma plantação
 
 O ato da colheita no sonho indica que chegou o momento de receber as recompensas pelo seu trabalho dedicado. O que antes era apenas uma semente de ideia ou um esforço solitário agora se concretiza em ganhos tangíveis.
 
 A colheita farta celebra a justiça do universo e a importância de honrar o tempo certo de cada processo na vida prática.
 
-##### Sonhar com ervas daninhas invadindo o jardim
+#### Sonhar com ervas daninhas invadindo o jardim
 
 Ver ervas daninhas ou pragas destruindo um jardim bonito alerta para a presença de maus hábitos, pensamentos intrusivos ou pessoas invejosas prejudicando a sua paz.
 
 O sonho convida você a fazer uma "limpeza" no seu ambiente: afaste-se de fofocas, elimine crenças limitantes e proteja o seu espaço sagrado contra influências negativas.
 
-##### Sonhar com flores nascendo em solo árido
+#### Sonhar com flores nascendo em solo árido
 
 Observar uma flor bonita crescendo em meio às pedras ou no deserto é um símbolo emocionante de **resiliência e esperança**. Demonstra que, mesmo nas circunstâncias mais difíceis, a sua força interior é capaz de fazer florescer a beleza e a solução.
 
@@ -102,8 +102,5 @@ Para transformar o simbolismo do seu sonho em ações transformadoras no dia a d
 3. **Seja Paciente com Seus Projetos:** Se você está em fase de "semeadura", não se exija resultados imediatos; respeite o tempo de crescimento de cada ideia.
 4. **Cultive a Gratidão:** Agradeça pelas bênçãos e colheitas que você já alcançou; a gratidão é o adubo mais poderoso para atrair nova fartura.
 
-#### Conclusão
-
 Sonhar com flores, jardins e plantações é um lembrete poético de que a nossa mente é um terreno fértil. Tudo o que plantamos com amor, paciência e verdade inevitavelmente desabrochará em forma de paz, prosperidade e beleza.
-
 Abrace a renovação trazida por esse sonho e continue cuidando da sua jornada com a certeza de que a vida sempre recompensa quem sabe cultivar o bem.
