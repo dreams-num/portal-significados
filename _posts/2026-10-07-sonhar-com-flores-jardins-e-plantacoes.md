@@ -55,7 +55,7 @@ Encontrar flores murchas, secas ou caindo das pétalas funciona como um alerta c
 
 Também pode indicar que você tem negligenciado as suas próprias necessidades emocionais ou deixando um relacionamento esfriar por falta de diálogo. É hora de renovar as energias e focar no autocuidado.
 
-##### Sonhar que ganha um buquê de flores
+#### Sonhar que ganha um buquê de flores
 
 Receber um buquê de flores de presente representa reconhecimento, afeto e admiração sincera. Se a pessoa que entrega o buquê for conhecida, o sonho destaca a força desse laço e a cumplicidade entre vocês.
 
