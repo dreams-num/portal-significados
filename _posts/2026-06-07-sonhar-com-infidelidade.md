@@ -8,11 +8,12 @@ sonho_grupo: "Corpo e Sinais Físicos"
 keywords: "sonhar com ex, sonhar com traição, sonhar com infidelidade, ex-parceiro no sonho, feridas do passado, insegurança, encerramento emocional, autoestima, significado dos sonhos"
 image: "/assets/images/sonhar-infidelidade.webp"
 image_alt: "Ilustração sobre sonhar com ex-parceiro, traição e infidelidade"
+last_modified_at: 2026-11-29
 ---
 
 # Sonhar com Ex-Parceiro, Traição e Infidelidade: Feridas do Passado, Insegurança e Encerramento Emocional
 
-Poucas experiências no mundo dos sonhos provocam tamanha confusão, mal-estar e tempestade emocional quanto aquelas que envolvem ex-parceiros, cenas de traição ou atos de infidelidade. Acordar após ver o atual parceiro nos braços de outra pessoa — ou despertar com a vívida lembrança de um antigo amor que já deveria estar no passado — costuma deixar um rastro de dúvida, ciúme retroativo e ansiedade durante todo o dia.
+Poucas experiências no mundo dos sonhos provocam tamanha confusão, mal-estar e tempestade emocional quanto aquelas que envolvem ex-parceiros, cenas de traição ou atos de infidelidade. Acordar após ver o atual parceiro nos braços de outra pessoa, ou despertar com a vívida lembrança de um antigo amor que já deveria estar no passado, costuma deixar um rastro de dúvida, ciúme retroativo e ansiedade durante todo o dia.
 
 A reação mais comum de quem vivencia esses sonhos é o sobressalto imediato seguido de perguntas angustiadas: "Será que isso foi um aviso de que estou sendo traído na vida real?", "Será que eu ainda amo meu ex-namorado?", ou "Por que sonhei que traí se amo meu parceiro?"
 
