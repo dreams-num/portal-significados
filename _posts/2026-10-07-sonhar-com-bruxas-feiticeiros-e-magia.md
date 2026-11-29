@@ -13,7 +13,7 @@ last_modified_at: 2026-11-29
 
 ## Sonhar com Bruxas, Feiticeiros e Magia: Poder Pessoal, Intuição e Ilusões
 
-#### O significado de sonhar com bruxas e magia?
+### O significado de sonhar com bruxas e magia?
 
 * **Sabedoria Ancestral:** A bruxa e o feiticeiro simbolizam o conhecimento oculto, a intuição aguçada e o domínio da natureza.
 * **Poder Pessoal:** Praticar magia no sonho revela a capacidade de transformar a sua própria realidade e influenciar acontecimentos.
@@ -40,25 +40,25 @@ O **mago ou alquimista** é o arquétipo do Mestre Interno (*Senex* ou *Wise Old
 
 O papel que você desempenha no ritual ou no encontro mágico define o significado prático da mensagem.
 
-##### Sonhar que você é uma bruxa ou praticante de magia
+#### Sonhar que você é uma bruxa ou praticante de magia
 Sentir-se realizando feitiços benéficos ou manipulando energias no sonho revela a expansão do seu poder pessoal. Você está descobrindo que possui os recursos necessários para alterar a sua realidade, superar obstáculos profissionais e criar oportunidades. Indica também uma fase de forte intuição e sensibilidade espiritual.
 
-##### Sonhar com uma bruxa boa ou anciã curandeira
+#### Sonhar com uma bruxa boa ou anciã curandeira
 Encontrar uma figura feminina sábia que lhe oferece conselhos, ervas ou um objeto mágico é um sinal de bênção e proteção espiritual. Esse sonho indica que você receberá apoio valioso de uma pessoa experiente ou que deve confiar plenamente na sua voz interior ao tomar decisões importantes.
 
-##### Sonhar que é vítima de um feitiço ou bruxaria maléfica
+#### Sonhar que é vítima de um feitiço ou bruxaria maléfica
 Sentir-se paralisado ou enfeitiçado por alguém no sonho alerta para a presença de manipulações e relacionamentos tóxicos em sua vida. Alguém pode estar tentando controlar suas escolhas por meio de chantagem emocional ou falsas promessas. O sonho exige que você imponha limites claros e proteja a sua autonomia.
 
-##### Sonhar com um caldeirão fervendo ou ritual mágico
+#### Sonhar com um caldeirão fervendo ou ritual mágico
 O caldeirão é o símbolo supremo da transformação e da gestação de novas ideias. Ver elementos sendo misturados em um caldeirão indica que vários aspectos da sua vida (trabalho, sentimentos, espiritualidade) estão sendo processados para gerar uma nova fase de renovação e maturidade.
 
-##### Sonhar com um mago sábio ou feiticeiro poderoso
+#### Sonhar com um mago sábio ou feiticeiro poderoso
 A presença de um mago instruindo você aponta para a necessidade de buscar conhecimento qualificado e agir com estratégia. O sonho indica que soluções impulsivas não funcionarão; você precisará de disciplina, estudo e planejamento para alcançar suas metas mais elevadas.
 
-##### Sonhar com vassoura de bruxa ou voo mágico
+#### Sonhar com vassoura de bruxa ou voo mágico
 A vassoura de bruxa é um instrumento duplo: serve para limpar e purificar o ambiente e para alçar voos acima da realidade terrena. Sonhar com esse elemento indica o desejo de se libertar de crenças limitantes e de enxergar os seus problemas a partir de uma perspectiva mais elevada e abrangente.
 
-##### Sonhar com símbolos mágicos (pentagramas, poções e varinhas)
+#### Sonhar com símbolos mágicos (pentagramas, poções e varinhas)
 * **Varinha Mágica:** Simboliza a força da intenção focada e a capacidade de direcionar a sua energia para objetivos claros.
 * **Poção Mágica:** Beber uma poção benéfica indica cura emocional e restauração da vitalidade; beber algo amargo alerta para decisões precipitadas.
 * **Pentagrama:** Símbolo de proteção e equilíbrio entre os quatro elementos da natureza (terra, água, fogo, ar) e o espírito.
