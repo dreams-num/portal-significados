@@ -62,13 +62,13 @@ Estar em uma floresta fechada, onde a luz do sol mal consegue atravessar a copa 
 
 Apesar do tom misterioso, a floresta não é necessariamente uma ameaça; ela representa o convite da sua mente para desacelerar, escutar a intuição e avançar com calma, um passo de cada vez.
 
-##### Sonhar que se perde em uma floresta
+#### Sonhar que se perde em uma floresta
 
 Ficar perdido em uma floresta indica que você se sente desorientado diante das pressões do dia a dia ou perdeu o contato com os seus valores fundamentais. A rotina agitada pode ter afastado você do seu verdadeiro propósito.
 
 Encontrar uma clareira ou um caminho de saída no sonho sinaliza que a clareza mental retornará assim que você concordar em simplificar as suas prioridades e olhar para dentro.
 
-##### Sonhar com raízes profundas sob a terra
+#### Sonhar com raízes profundas sob a terra
 
 Ver raízes fortes se aprofundando no solo ou brotando da terra resgata a importância da **sua base e valores morais**. Esse sonho surge quando você precisa se lembrar de quem você é e de onde veio antes de tomar uma decisão importante.
 
@@ -80,7 +80,7 @@ Ver uma árvore pegando fogo simboliza uma transformação intensa e avassalador
 
 Se a árvore não é consumida pelas chamas (como no símbolo da sarça ardente), o sonho traz uma mensagem de profunda proteção espiritual e renovação de forças.
 
-##### Sonhar que planta uma muda de árvore
+#### Sonhar que planta uma muda de árvore
 
 Plantar uma árvore no sonho é um ato de profunda esperança e visão de futuro. Demonstra que você está iniciando algo cujos frutos maiores serão colhidos ao longo dos próximos anos — como a fundação de uma família, um novo negócio ou um estilo de vida mais saudável.
 
