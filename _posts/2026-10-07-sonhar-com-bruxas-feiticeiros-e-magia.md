@@ -8,11 +8,12 @@ sonho_grupo: "Símbolos e Arquétipos"
 keywords: "sonhar com bruxas, sonhar com feiticeiros, sonhar com magia, poder pessoal, intuição, sabedoria ancestral, feitiços, ilusões, significado dos sonhos"
 image: "/assets/images/sonhar-com-bruxas-feiticeiros-e-magia.webp"
 image_alt: "Ilustração sobre sonhar com bruxas, feiticeiros e magia"
+last_modified_at: 2026-11-29
 ---
 
-### Sonhar com Bruxas, Feiticeiros e Magia: Poder Pessoal, Intuição e Ilusões
+## Sonhar com Bruxas, Feiticeiros e Magia: Poder Pessoal, Intuição e Ilusões
 
-##### Em resumo: o que significa sonhar com bruxas e magia?
+#### O significado de sonhar com bruxas e magia?
 
 * **Sabedoria Ancestral:** A bruxa e o feiticeiro simbolizam o conhecimento oculto, a intuição aguçada e o domínio da natureza.
 * **Poder Pessoal:** Praticar magia no sonho revela a capacidade de transformar a sua própria realidade e influenciar acontecimentos.
