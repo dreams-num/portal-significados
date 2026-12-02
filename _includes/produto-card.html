@@ -1,0 +1,72 @@
+{% assign produto = site.data.produtos[include.produto] %}
+
+{% if produto and produto.ativo == true and produto.url %}
+
+<div class="affiliate-product-card">
+
+    {% if produto.imagem %}
+    <div class="affiliate-product-image">
+        <img
+            src="{{ produto.imagem | relative_url }}"
+            alt="{{ produto.nome | escape }}"
+            loading="lazy"
+        >
+    </div>
+    {% endif %}
+
+    <div class="affiliate-product-content">
+
+        {% if produto.marketplace %}
+        <span class="affiliate-product-marketplace">
+            {{ produto.marketplace | escape }}
+        </span>
+        {% endif %}
+
+        <h3 class="affiliate-product-title">
+            {{ produto.nome | escape }}
+        </h3>
+
+        {% if produto.descricao %}
+        <p class="affiliate-product-description">
+            {{ produto.descricao | escape }}
+        </p>
+        {% endif %}
+
+        {% if produto.avaliacao or produto.vendas %}
+        <div class="affiliate-product-info">
+
+            {% if produto.avaliacao %}
+            <span>★ {{ produto.avaliacao | escape }}</span>
+            {% endif %}
+
+            {% if produto.vendas %}
+            <span>{{ produto.vendas | escape }}</span>
+            {% endif %}
+
+        </div>
+        {% endif %}
+
+        {% if produto.preco %}
+        <p class="affiliate-product-price">
+            {{ produto.preco | escape }}
+        </p>
+        {% endif %}
+
+        <a
+            class="affiliate-product-button"
+            href="{{ produto.url | escape }}"
+            target="_blank"
+            rel="sponsored nofollow noopener"
+        >
+            Ver produto
+        </a>
+
+        <p class="affiliate-product-disclaimer">
+            Podemos receber uma comissão pela compra realizada através deste link,
+            sem custo adicional para você.
+        </p>
+
+    </div>
+</div>
+
+{% endif %}
