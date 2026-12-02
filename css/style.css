@@ -1058,11 +1058,14 @@ a.dream-pill:hover { background: #F3CD76; }
         width: 100%;
     }
    
-}/* Correção de contraste dos botões dos produtos afiliados */
+}
 
-.affiliate-product-card .affiliate-product-button,
-.affiliate-product-card .affiliate-product-button:visited,
-.affiliate-product-card .affiliate-product-button:hover {
-    color: #24172F;
+/* Correção definitiva do contraste dos botões afiliados */
+
+.affiliate-product-card a.affiliate-product-button,
+.affiliate-product-card a.affiliate-product-button:visited,
+.affiliate-product-card a.affiliate-product-button:hover,
+.affiliate-product-card a.affiliate-product-button:focus-visible {
+    color: #24172F !important;
 }
 
