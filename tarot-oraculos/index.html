@@ -21,14 +21,14 @@ description: "Explore o universo do Tarot, baralho cigano, Petit Lenormand e or√
 
         <h2>Tarot e Baralhos</h2>
 
-        {% assign produtos_tarot = site.data.produtos | where_exp: "item", "item[1].ativo == true" | where: "1.categoria", "tarot-oraculos" %}
+{% for item in site.data.produtos %}
+    {% assign chave_produto = item[0] %}
+    {% assign dados_produto = item[1] %}
 
-        {% for produto in site.data.produtos %}
-            {% if produto[1].ativo == true and produto[1].categoria == "tarot-oraculos" %}
-                {% assign chave_produto = produto[0] %}
-                {% include produto-card.html produto=chave_produto %}
-            {% endif %}
-        {% endfor %}
+    {% if dados_produto.ativo == true and dados_produto.categoria == "tarot-oraculos" %}
+        {% include produto-card.html produto=chave_produto %}
+    {% endif %}
+{% endfor %}
 
     </section>
 
