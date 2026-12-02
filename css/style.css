@@ -905,3 +905,153 @@ a.dream-pill:hover { background: #F3CD76; }
     margin-top: 18px;
   }
 }
+
+
+/* ==========================================================
+   CARDS DE PRODUTOS AFILIADOS
+   Universo dos Significados
+   ========================================================== */
+
+.affiliate-product-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    width: 100%;
+    max-width: 760px;
+    margin: 32px auto;
+    padding: 22px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+}
+
+.affiliate-product-image {
+    flex: 0 0 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.affiliate-product-image img {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.affiliate-product-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.affiliate-product-marketplace {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: var(--gold-primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.affiliate-product-title {
+    margin: 0 0 10px;
+    color: var(--text-main);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.affiliate-product-description {
+    margin: 0 0 12px;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.affiliate-product-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 10px 0;
+    color: var(--gold-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.affiliate-product-price {
+    margin: 14px 0;
+    color: var(--gold-primary);
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.affiliate-product-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 11px 24px;
+    background: var(--btn-gradient);
+    border: none;
+    border-radius: 8px;
+    color: #100C1F;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.affiliate-product-button:hover {
+    color: #100C1F;
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+}
+
+.affiliate-product-disclaimer {
+    margin: 12px 0 0;
+    color: var(--text-muted);
+    font-size: 0.72rem;
+    line-height: 1.5;
+}
+
+/* Responsividade para celulares */
+
+@media (max-width: 600px) {
+    .affiliate-product-card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+        margin: 26px auto;
+        padding: 18px;
+    }
+
+    .affiliate-product-image {
+        flex-basis: auto;
+        width: 100%;
+    }
+
+    .affiliate-product-image img {
+        width: 100%;
+        max-width: 220px;
+        height: 200px;
+        margin: 0 auto;
+    }
+
+    .affiliate-product-title {
+        font-size: 1.1rem;
+    }
+
+    .affiliate-product-button {
+        display: flex;
+        width: 100%;
+    }
+}
+
