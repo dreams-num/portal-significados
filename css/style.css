@@ -315,14 +315,14 @@ article p {
 }
 
 /* Links do conteúdo */
-main a, 
-.container a:not(.btn-square):not(.badge-active):not(.logo):not(.dream-pill):not(.dream-letter-link) {
+main a:not(.affiliate-product-button), 
+.container a:not(.btn-square):not(.badge-active):not(.logo):not(.dream-pill):not(.dream-letter-link):not(.affiliate-product-button) {
     color: #f3e5ab !important;
     text-decoration: none;
 }
 
-main a:hover, 
-.container a:not(.btn-square):not(.badge-active):not(.logo):not(.dream-pill):not(.dream-letter-link):hover {
+main a:not(.affiliate-product-button):hover, 
+.container a:not(.btn-square):not(.badge-active):not(.logo):not(.dream-pill):not(.dream-letter-link):not(.affiliate-product-button):hover {
     color: var(--gold-primary) !important;
     text-decoration: underline;
 }
