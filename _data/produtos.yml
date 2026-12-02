@@ -10,6 +10,7 @@ tarot-zen-osho:
   preco: "R$ 159,00"
   comissao: "12%"
   estoque: "+50 disponíveis"
+  imagem: "assets/images/produtos/taro-zen-osho.webp"
   url: "https://meli.la/1M82ixy"
 
 kit-petit-lenormand:
@@ -20,6 +21,7 @@ kit-petit-lenormand:
   preco: "R$ 268,00"
   comissao: "12%"
   estoque: "+25 disponíveis"
+  imagem: "assets/images/produtos/livro-baralho-petit.webp"
   url: "https://meli.la/1sKEvv3"
 
 oraculo-feminino-selvagem:
@@ -30,6 +32,7 @@ oraculo-feminino-selvagem:
   preco: "R$ 104,52"
   comissao: "12%"
   estoque: "+50 disponíveis"
+  imagem: "assets/images/produtos/oraculo-feminino-selvagem.webp"
   url: "https://meli.la/1yv8b5B"
 
 oraculo-sagrado-cristais:
@@ -40,5 +43,6 @@ oraculo-sagrado-cristais:
   preco: "R$ 181,90"
   comissao: "12%"
   estoque: "+25 disponíveis"
+  imagem: "assets/images/produtos/oraculo-sagrado-cristais.webp"
   url: "https://meli.la/2C4NfP5"
 
