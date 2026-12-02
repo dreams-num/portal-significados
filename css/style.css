@@ -1001,7 +1001,7 @@ a.dream-pill:hover { background: #F3CD76; }
     background: var(--btn-gradient);
     border: none;
     border-radius: 8px;
-    color: #100C1F;
+    color: #24172F;
     font-size: 0.92rem;
     font-weight: 700;
     text-align: center;
@@ -1010,7 +1010,7 @@ a.dream-pill:hover { background: #F3CD76; }
 }
 
 .affiliate-product-button:hover {
-    color: #100C1F;
+    color: #24172F;
     filter: brightness(1.08);
     transform: translateY(-2px);
 }
@@ -1020,6 +1020,10 @@ a.dream-pill:hover { background: #F3CD76; }
     color: var(--text-muted);
     font-size: 0.72rem;
     line-height: 1.5;
+}
+
+.affiliate-product-button:hover {
+    color: #24172F;
 }
 
 /* Responsividade para celulares */
