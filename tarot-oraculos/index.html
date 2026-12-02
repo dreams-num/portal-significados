@@ -1,0 +1,35 @@
+---
+layout: default
+title: "Tarot e Oráculos: Significados e Ferramentas de Autoconhecimento"
+description: "Explore o universo do Tarot, baralho cigano, Petit Lenormand e oráculos. Conheça ferramentas de reflexão, espiritualidade e autoconhecimento."
+---
+
+<main class="main-content container">
+
+    <section class="hero">
+        <div class="container" style="text-align: center;">
+            <h1>Tarot e Oráculos</h1>
+            <p>
+                Explore o universo do Tarot, dos oráculos e das cartas.
+                Conheça diferentes ferramentas de reflexão,
+                espiritualidade e autoconhecimento.
+            </p>
+        </div>
+    </section>
+
+    <section class="categories-grid container">
+
+        <h2>Tarot e Baralhos</h2>
+
+        {% assign produtos_tarot = site.data.produtos | where_exp: "item", "item[1].ativo == true" | where: "1.categoria", "tarot-oraculos" %}
+
+        {% for produto in site.data.produtos %}
+            {% if produto[1].ativo == true and produto[1].categoria == "tarot-oraculos" %}
+                {% assign chave_produto = produto[0] %}
+                {% include produto-card.html produto=chave_produto %}
+            {% endif %}
+        {% endfor %}
+
+    </section>
+
+</main>
