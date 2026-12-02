@@ -1057,5 +1057,12 @@ a.dream-pill:hover { background: #F3CD76; }
         display: flex;
         width: 100%;
     }
+   
+}/* Correção de contraste dos botões dos produtos afiliados */
+
+.affiliate-product-card .affiliate-product-button,
+.affiliate-product-card .affiliate-product-button:visited,
+.affiliate-product-card .affiliate-product-button:hover {
+    color: #24172F;
 }
 
