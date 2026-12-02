@@ -2,11 +2,43 @@
 # CATÁLOGO CENTRAL DE PRODUTOS AFILIADOS
 # Universo dos Significados
 # ==========================================================
-#
-# Os produtos serão cadastrados neste arquivo.
-# Cada produto terá um identificador exclusivo.
-# Os dados poderão ser utilizados em diferentes artigos.
-#
-# Não cadastrar produtos sem links e informações validadas.
+tarot-zen-osho:
+  ativo: true
+  categoria: tarot-oraculos
+  marketplace: Mercado Livre
+  nome: "Tarô Zen de Osho — Caixa com Livro e 79 Cartas"
+  preco: "R$ 159,00"
+  comissao: "12%"
+  estoque: "+50 disponíveis"
+  url: "https://meli.la/1M82ixy"
 
-{}
+kit-petit-lenormand:
+  ativo: true
+  categoria: tarot-oraculos
+  marketplace: Mercado Livre
+  nome: "O Livro Completo do Baralho Petit Lenormand + Baralho"
+  preco: "R$ 268,00"
+  comissao: "12%"
+  estoque: "+25 disponíveis"
+  url: "https://meli.la/1sKEvv3"
+
+oraculo-feminino-selvagem:
+  ativo: true
+  categoria: tarot-oraculos
+  marketplace: Mercado Livre
+  nome: "O Oráculo Sagrado do Feminino Selvagem — Livro e 52 Cartas"
+  preco: "R$ 104,52"
+  comissao: "12%"
+  estoque: "+50 disponíveis"
+  url: "https://meli.la/1yv8b5B"
+
+oraculo-sagrado-cristais:
+  ativo: true
+  categoria: tarot-oraculos
+  marketplace: Mercado Livre
+  nome: "Oráculo Sagrado dos Cristais — Livro e 50 Cartas"
+  preco: "R$ 181,90"
+  comissao: "12%"
+  estoque: "+25 disponíveis"
+  url: "https://meli.la/2C4NfP5"
+
