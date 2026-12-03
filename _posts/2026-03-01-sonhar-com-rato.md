@@ -41,7 +41,7 @@ Espiritualmente, sonhar com ratos é um alerta forte contra a desonestidade, a i
 ### 2. Rivalidades e Reconciliação
 Da mesma forma, o tubarão em águas claras sinaliza que, enquanto você desfruta de um período de prosperidade ou atenção, a inveja e a rivalidade estão trabalhando silenciosamente contra a sua paz. Ver um tubarão morto no sonho anuncia o fim de hostilidades, a reconciliação com inimigos e o retorno da estabilidade financeira e emocional.
 
-{% include banner.html id="limpeza_reiki" %}
+{% include produto-card.html produto="limpeza_reiki" %}
 
 ---
 
@@ -58,6 +58,9 @@ Da mesma forma, o tubarão em águas claras sinaliza que, enquanto você desfrut
 - **Tubarão Morto ou Derrotado:** Significa a restauração da paz, o cancelamento de ameaças e a recuperação da prosperidade.
 
 ---
+
+{% include produto-card.html produto="sinastria_lais" %}
+
 
 ## Como Interpretar o Seu Sonho: Passo a Passo
 
