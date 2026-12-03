@@ -1,6 +1,6 @@
 {% assign produto = site.data.produtos[include.produto] %}
 
-{% if produto and produto.ativo == true and produto.url %}
+{% if produto and produto.ativo == true and produto.url != blank %}
 
 <div class="affiliate-product-card">
 
