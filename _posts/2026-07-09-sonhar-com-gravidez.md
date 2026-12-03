@@ -45,6 +45,8 @@ Um bebê recém-nascido exige proteção absoluta, carinho e atenção constante
 
 ---
 
+{% include produto-card.html produto="kit-petit-lenormand" %}
+
 ## Cenários Frequentes e Seus Significados
 
 Para interpretar com clareza o que a sua mente noturna está tentando comunicar, é preciso examinar as circunstâncias específicas em que a gravidez ou o bebê apareceram.
@@ -74,6 +76,9 @@ Assistir à perda de uma gravidez em sonho provoca imensa tristeza, mas carrega 
 - **Significado:** Simboliza a interrupção precoce de um plano, o cancelamento de um contrato ou o fim repentino de uma expectativa. Funciona como um aviso para que você proteja melhor as suas criações e não desista dos seus objetivos diante das primeiras dificuldades.
 
 ---
+
+{% include produto-card.html produto="oraculo-feminino-selvagem" %}
+
 
 ## Como Interpretar o Seu Sonho com Gravidez e Bebês: Passo a Passo
 
