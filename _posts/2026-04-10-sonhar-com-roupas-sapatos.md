@@ -34,6 +34,8 @@ Enquanto as roupas cobrem e protegem, as joias são usadas para destacar e embel
 
 ---
 
+{% include produto-card.html produto="curso_tarot_nei" %}
+
 ## A Perspectiva Espiritual: Vestimentas de Honra, Alianças e Discernimento
 
 No plano espiritual e nas tradições clássicas de interpretação de símbolos, as vestimentas e os adornos possuem significados solenes sobre a saúde moral e o favor espiritual.
@@ -67,6 +69,9 @@ Um dos sonhos mais angustiantes e frequentes em todas as culturas.
 - **Joias Falsas ou Bijuterias:** Alerta contra aparências enganosas e pessoas fúteis no seu ambiente social que ostentam qualidades e riquezas que não possuem.
 
 ---
+
+{% include produto-card.html produto="velas_decorativas" %}
+
 
 ## Como Interpretar o Seu Sonho com Roupas e Joias: Passo a Passo
 
