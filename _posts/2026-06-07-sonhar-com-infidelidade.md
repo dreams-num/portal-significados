@@ -21,7 +21,9 @@ Contudo, na linguagem simbólica do inconsciente e da mente espiritual, sonhos c
 
 Neste artigo, você compreenderá as causas psicológicas e as revelações espirituais por trás dos sonhos com ex-parceiros e traições, aprendendo a transformar a aflição da noite em uma oportunidade de cura, fortalecimento da autoestima e restauração da paz interior.
 
----
+
+{% include produto-card.html produto="sinastria_lais" %}
+
 
 ## A Perspectiva Psicológica: Espelhos do Autovalor e Padrões Não Resolvidos
 
@@ -71,7 +73,7 @@ Acordar com raiva do parceiro por causa de uma traição no sonho é extremament
 Ver um amigo de confiança traindo você ou ver a traição ocorrendo dentro do ambiente familiar provoca grande mal-estar.
 - **Significado:** Alerta para quebra de confiança no seu ambiente social ou profissional. Aponta que você se sente vulnerável a fofocas, concorrência desleal ou atitudes falsas de pessoas que aparentavam lealdade na vida desperta.
 
----
+{% include produto-card.html produto="kit-petit-lenormand" %}
 
 ## Como Interpretar e Superar Esses Sonhos: Passo a Passo Prático
 
