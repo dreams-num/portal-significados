@@ -18,7 +18,7 @@ Na interpretação simbólica, a cobra ocupa um papel de destaque por ser um sí
 
 Para compreender com clareza o que a mente noturna está tentando comunicar, é preciso examinar esse réptil sob dois ângulos fundamentais que se completam: o simbolismo psicológico do inconsciente e as revelações espirituais de alerta e intuição.
 
-## Em resumo: o que significa sonhar com cobras?
+## O que significa sonhar com cobras?
 
 > **Em uma perspectiva simbólica, a cobra não representa necessariamente algo negativo. O significado depende do contexto do sonho.**
 
@@ -74,6 +74,7 @@ O veneno do réptil representa simbolicamente palavras maliciosas, intenções o
 O aviso chega justamente para que o perigo possa ser desarmado e neutralizado antes de se materializar na vida desperta.
 
 ---
+{% include produto-card.html produto="velas_decorativas" %}
 
 ## Cenários Frequentes com Cobras e Seus Significados
 
@@ -103,10 +104,9 @@ Quando serpentes aparecem deslizando no meio da relva ou escondidas ao longo de 
 - **A Naja (Cobra de Capuço):** Por erguer a cabeça e expandir o capuço na região do pescoço, a naja está diretamente associada à área da comunicação e ao chakra laríngeo. Sinaliza a necessidade de dominar a própria fala, evitando fofocas impulsivas, ou de se defender contra declarações venenosas que se espalham rapidamente.
 - **Cobra Pregada em uma Haste ou Bastão:** Resgatando a emblemática imagem médica do caduceu e a referência espiritual histórica, a cobra suspensa em um bastão deixa de ser um presságio de medo para se tornar o emblema máximo da restauração, da superação de enfermidades e da cura física e espiritual.
 
-{% include banner.html id="limpeza_reiki" %}
+{% include produto-card.html produto="limpeza_reiki" %}
 
 ---
-{% include banner.html id="velas_decorativas" %}
 
 ## Como Interpretar o Seu Sonho com Cobra: Um Guia Prático
 
