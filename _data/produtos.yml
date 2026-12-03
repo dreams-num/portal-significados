@@ -2,6 +2,72 @@
 # CATÁLOGO CENTRAL DE PRODUTOS AFILIADOS
 # Universo dos Significados
 # ==========================================================
+
+limpeza_reiki:
+  ativo: true
+  marketplace: Kiwify
+  nome: "Limpeza Energética de Entidades Negativas"
+  alt: "Limpeza Energética de Entidades Negativas"
+  imagem: "/assets/images/banner_reiki_800x800.webp"
+  url: "https://kiwify.app/xDQ06At?afid=D9h0X0pM"
+
+sinastria_lais:
+  ativo: true
+  marketplace: Kiwify
+  nome: "Sinastria por Lais Càsttèlo"
+  alt: "Sinastria por Lais Càsttèlo"
+  imagem: "/assets/images/banner_sinastria_800x800.webp"
+  url: "https://pay.kiwify.com.br/rGgqZMX?afid=LZQe9Ds2"
+
+curso_tarot_nei:
+  ativo: true
+  marketplace: Mercado Livre
+  nome: "Curso completo de Tarô - Nei Naiff"
+  alt: "Curso completo de Tarô - Nei Naiff"
+  imagem: "/assets/images/banner-curso-tarot-nei-800x800.webp"
+  url: "https://meli.la/2TQAm2f"
+
+12_placas_zodiaco:
+  ativo: true
+  marketplace: Mercado Livre
+  nome: "Decoração Mística Esotérica"
+  alt: "Decoração Mística Esotérica"
+  imagem: "/assets/images/banner_placas_zodiaco_800x800.webp"
+  url: "https://meli.la/2ZVWuyR"
+
+quadro_decorativo:
+  ativo: true
+  marketplace: Mercado Livre
+  nome: "Quadro Homem Astrologia com Vidro"
+  alt: "Quadro Homem Astrologia com Vidro"
+  imagem: "/assets/images/banner_quadro_astrologia_800X800.webp"
+  url: "https://meli.la/2VgYAsc"
+
+grimorio_nome:
+  ativo: true
+  marketplace: Mercado Livre
+  nome: "Grimório 200 Folhas Harry Potter com Seu Nome"
+  alt: "Grimório 200 Folhas Harry Potter com Seu Nome"
+  imagem: "/assets/images/banner_grimorio_nome_800x800.webp"
+  url: "https://meli.la/2ejEQHn"
+
+mandala_flor_lotus:
+  ativo: true
+  marketplace: Mercado Livre
+  nome: "Mandala Flor de Lótus Acrílico 120 cm - Geometria Sagrada"
+  alt: "Mandala Flor de Lótus Acrílico 120 cm"
+  imagem: "/assets/images/banner_mandala_flor_lotus_800x800.webp"
+  url: "https://meli.la/1TjpAn3"
+
+velas_decorativas:
+  ativo: true
+  marketplace: Mercado Livre
+  nome: "Kit 24 Velas Decorativas Aromáticas Mandala em Lata Arabesco"
+  alt: "Kit 24 Velas Decorativas Aromáticas Mandala em Lata Arabesco"
+  imagem: "/assets/images/banner_velas_decorativas_800x800.webp"
+  url: "https://meli.la/2TEvT6p"
+
+
 tarot-zen-osho:
   ativo: true
   categoria: tarot-oraculos
