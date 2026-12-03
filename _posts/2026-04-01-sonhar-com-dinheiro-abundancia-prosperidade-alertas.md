@@ -39,7 +39,8 @@ Nos textos sagrados da sabedoria antiga, o dinheiro inesperado e limpo que apare
 ### 2. A Sacralidade do Fluxo e a Armadilha da Acumulação
 Não é prosperidade espiritual acumular coisas avidamente e guardá-las para si. A mente espiritual e o fluxo da vida estarão em consonância, e as coisas cuidarão de si mesmas. Quando o sonho mostra cofres, bancos ou um desejo obsessivo de esconder coisas, a mente espiritual está alertando sobre o “espírito de escassez”. O dinheiro representa energia, e pode haver um apego extremo às coisas, especialmente no âmbito material, fazendo com que as pessoas percam o alinhamento com o fluxo da vida.
 
-{% include banner.html id="mandala_flor_lotus" %}
+{% include produto-card.html produto="quadro_decorativo" %}
+
 
 ## Achar, Ganhar ou Perder Dinheiro: As Ações e Seus Significados
 
@@ -79,6 +80,8 @@ Se você sonha que está roubando dinheiro, isso significa que pode agir com imp
 
 ### 3. Dinheiro Emprestado e Dívidas
 Se você sonha que gasta dinheiro emprestado ou contrai dívidas pesadas, isso significa que está “vivendo da renda de outras pessoas” do ponto de vista emocional ou profissional. Seu sonho alerta que essa situação é temporária e lhe trará constrangimento e restringirá sua liberdade. A independência é a base sobre a qual você pode construir um futuro e um amor verdadeiros.
+
+{% include produto-card.html produto="mandala_flor_lotus" %}
 
 ## Riqueza Material vs. Abundância Interior
 
