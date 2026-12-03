@@ -41,6 +41,8 @@ Se a mensagem em um sonho contém palavras claras de conforto ou advertência, e
 
 ---
 
+{% include produto-card.html produto="12_placas_zodiaco" %}
+
 ## Cenários Frequentes e Seus Significados
 
 ### 1. Sonhar com Celular ou Telefone
@@ -56,6 +58,9 @@ Se a mensagem em um sonho contém palavras claras de conforto ou advertência, e
 - **Significado:** Reflete distrações do cotidiano que estão fazendo você perder oportunidades valiosas ou ignorar conselhos sábios de amigos e da sua própria consciência.
 
 ---
+
+{% include produto-card.html produto="velas_decorativas" %}
+
 
 ## Como Interpretar o Seu Sonho: Passo a Passo
 
